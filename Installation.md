@@ -30,9 +30,7 @@ You may additionally install spyder, which is a nice matlab-looking free editor:
 
 
 
-# Data assimilation / Invert modelling
 
-A data assimilation module of IGM to seek for optimal ice thickness, top ice surface, and ice flow parametrization, that best explain observational data while being consistent with the ice flow emulator is currently in preparation.
 
 
 
