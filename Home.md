@@ -1,5 +1,7 @@
  
-### <h1 align="center" id="title">Installing IGM</h1>
+### <h1 align="center" id="title">IGM WIKI</h1>
+
+### <h2 align="center" id="title">Installing IGM</h2>
 
 IGM is written in Python and requires the installation of libraries such as numpy, matplotlib, netCDF4, tensorflow (version 2.4.0 or later), and keras libraries. I recommend creating a dedicated Python environment 'igm' typing the following commands (here we use conda):
  
