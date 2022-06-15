@@ -1,5 +1,9 @@
 The Instructed Glacier Model (IGM) simulates the ice dynamics, surface mass balance, and its coupling through mass conservation to predict the evolution of glaciers, icefields, or ice sheets.
 
+$$
+P(x) = \frac{1}{\sigma\sqrt{2\pi}} e^{\frac{-(x-\mu)^2}{2\sigma^2}}
+$$
+
 The specificity of IGM is that it models the ice flow by a neural network, which is trained with state-of-the-art ice flow models. By doing so, the most computationally demanding model component is substituted by a cheap emulator, permitting speed-up of several orders of magnitude compared to traditional physical models at the cost of a minor loss in accuracy. Furthermore, using a neural network instead of a physical ice flow model strongly facilitates the inverse modeling required to assimilate data.
 
 IGM consists of an open-source Python package, which runs across both CPU and GPU and deals with two-dimensional gridded input and output data. Together with a companion library of ice flow emulators, IGM permits highly efficient and mechanically state-of-the-art. The structure of IGM facilitates the customization of model components to application and the coupling to other models. The computational efficiency of IGM is the result of fully-vectorialized mathematical operations thanks to the TensorFlow library.
