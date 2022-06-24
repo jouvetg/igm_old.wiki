@@ -7,3 +7,8 @@ IGM consists of an open-source Python package, which runs across both CPU and GP
 To run IGM, you are required to provide at least topographical data (the bedrock, and initial ice thickness if any) in a NetCDF file usually called geology.nc. IGM includes an inverse modeling/data assimilation module (of interest only for modern glaciers) that seeks for optimal conditions (e.g. ice thickness but not only) that fit at best observational data (provided in a file called observation.nc by default). The workflow that includes optional inverse modeling and forward modeling is depicted in the following flowchart.
 
 ![](https://github.com/jouvetg/igm/blob/main/fig/invert-forward.png)
+
+*How to start:* If you are unfamiliar with python, I recommend starting with collab notebook. Otherwise, I recomend to firt 
+
+*Operating System:* IGM was developed in a Linux environment but should on any system. At time of writing, IGM worked well on linux and windows OS, but issues were reported for the installation of TensorFlow on mac OS.
+
