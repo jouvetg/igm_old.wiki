@@ -8,7 +8,7 @@ To run IGM, you are required to provide at least topographical data (the bedrock
 
 ![](https://github.com/jouvetg/igm/blob/main/fig/invert-forward.png)
 
-*How to start:* If you are unfamiliar with python, I recommend starting with ![collab notebook](https://github.com/jouvetg/igm/wiki/1.-Quick-start-with-Colab-notebooks). Otherwise, I recommend first installing an igm python environment on your system and starting with examples. Then, you may explore further the documentation
+*How to start:* If you are unfamiliar with python, I recommend starting with [colab notebook](https://github.com/jouvetg/igm/wiki/1.-Quick-start-with-Colab-notebooks). Otherwise, I recommend first [installing](https://github.com/jouvetg/igm/wiki/2.-Installation) an igm python environment on your system and starting with [examples](https://github.com/jouvetg/igm/wiki/3.-Examples). Then, you may explore further the documentation.
 
 *Operating System:* IGM was developed in a Linux environment but should on any system. At time of writing, IGM worked well on linux and windows OS, but issues were reported for the installation of TensorFlow on mac OS.
 
