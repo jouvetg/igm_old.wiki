@@ -1,3 +1,4 @@
+Here you may find a few thematic video tutorial on IGM (password: igm):
 
 * IGM tutorial 1: [overview of IGM](https://vimeo.com/manage/videos/724616705)
 
